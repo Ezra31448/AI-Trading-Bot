@@ -1,0 +1,42 @@
+account_currency: "USD"
+symbol: "XAUUSD"
+contract_size: 100           # 1 lot = 100 oz
+leverage: 500
+
+broker:
+  mt5_terminal_path: ""     # if needed (Windows path to terminal) - optional
+  account_type: "demo"
+
+lot:
+  min_lot: 0.01
+  lot_step: 0.01
+  max_lot: 5.0
+
+risk:
+  percent_per_trade: 0.015  # 1.5%
+
+rr:
+  ratio: 2.0                # TP = 2 x SL
+
+trading_window:
+  server_tz: "Etc/GMT-2"
+  start_time_server: "14:00"
+  end_time_server: "17:00"
+
+concurrency:
+  max_open_trades: 3
+
+circuit_breaker:
+  max_drawdown_pct: 0.20
+
+market_filters:
+  spread_threshold_points: 30
+  slippage_deviation_points: 5
+
+trailing:
+  activation_ratio: 0.5       # start trailing when profit >= 50% of initial SL distance
+  trailing_step_usd: 0.10     # move SL each time price advances by this much
+  min_update_interval_s: 1.0  # minimum seconds between SL updates
+
+paper_trade: true
+default_ai_model: "both"     # "deepseek", "glm4.7", or "both"

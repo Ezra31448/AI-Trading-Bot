@@ -1,0 +1,8 @@
+MetaTrader5
+pyyaml
+pandas
+numpy
+pytz
+requests
+SQLAlchemy
+python-dotenv
